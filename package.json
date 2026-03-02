@@ -170,7 +170,7 @@
     "devDependencies": {
         "@types/json5": "0.0.30",
         "@types/node": "^6.0.117",
-        "tslint": "^4.5.1",
+        "tslint": "^5.20.1",
         "typescript": "^2.9.2"
     },
     "repository": {
@@ -181,7 +181,7 @@
     "dependencies": {
         "@types/vscode": "^1.44.0",
         "escape-html": "^1.0.3",
-        "json5": "^2.1.0",
+        "json5": "^2.2.2",
         "vscode-uri": "^1.0.6"
     }
 }
